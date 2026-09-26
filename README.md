@@ -31,7 +31,7 @@ Open a task notebook and run its cells from top to bottom. The notebook viewer l
 
 | Task | Topic | GitHub | Notebook viewer |
 |---|---|---|---|
-| 1 | Introduction and digital transformation | To be added after review | To be added after review |
+| 1 | Introduction and digital transformation | [task01_introduction.ipynb](task01_introduction.ipynb) | [nbviewer](https://nbviewer.org/github/dnhCL/EDS_Course/blob/main/task01_introduction.ipynb) |
 | 2 | Anatomy of the time series | Planned | Planned |
 | 3 | Project plan | Planned | Planned |
 | 4 | Visualisation | Planned | Planned |
