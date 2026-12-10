@@ -4,3 +4,4 @@ jupyterlab==4.3.2
 ipykernel==6.29.5
 nbconvert==7.16.4
 numpy==2.5.3
+statsmodels==0.15.0
