@@ -4,7 +4,9 @@ jupyterlab==4.3.2
 ipykernel==6.29.5
 nbconvert==7.16.4
 numpy==2.5.3
+scipy==1.18.1
 statsmodels==0.15.0
 scikit-learn==1.10.0
 pyomo==6.11.0
 highspy==1.16.1
+seaborn==0.13.2
