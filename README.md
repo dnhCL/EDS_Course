@@ -14,8 +14,7 @@ Daniel Núñez H. · Student code 261342EAXD · Dataset 261342
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-$env:OMP_NUM_THREADS = '1'; $env:OPENBLAS_NUM_THREADS = '1'; $env:MKL_NUM_THREADS = '1'
 jupyter lab
 ```
 
-Run the notebook from top to bottom in a fresh kernel. Random seeds are fixed (42). One thread keeps the SARIMA fits identical on any machine.
+Run the notebook from top to bottom in a fresh kernel. Random seeds are fixed (42).
